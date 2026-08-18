@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AURA Pro — Precision Spatial Audio Console</title>
+  <meta name="description" content="AURA Pro: studio-grade spatial audio headphones with adaptive ANC, AI voice isolation, and a real interactive 3D fitting console.">
+
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <div class="container">
+      <div class="nav-wrapper">
+        <div class="logo">
+          <span class="logo-mark"></span>
+          <span class="logo-text">AURA<span class="highlight">.PRO</span></span>
+        </div>
+
+        <ul class="nav-links">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#features" class="nav-link">Features</a></li>
+          <li><a href="#builder" class="nav-link">Build Yours</a></li>
+          <li><a href="#specs" class="nav-link">Specs</a></li>
+          <li><a href="#compare" class="nav-link">Compare</a></li>
+          <li><a href="#faq" class="nav-link">FAQ</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <button class="icon-btn" id="themeToggle" aria-label="Toggle light and dark theme" title="Toggle theme">◐</button>
+          <button class="icon-btn" id="cartToggle" aria-label="Open cart">
+            ☰
+            <span class="cart-count" id="cartCount" hidden>0</span>
+          </button>
+          <button class="btn-cta">Pre-Order Now</button>
+          <button class="hamburger" id="hamburgerBtn" aria-label="Open navigation menu">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="container">
+      <div class="hero-grid">
+        <div class="hero-content">
+          <div class="badge-new">
+            <span class="badge-dot"></span>
+            <span>NEW — AI Sound Isolation 2.0</span>
+          </div>
+
+          <h1 class="hero-title">Tune Into Sound, <span class="gradient-text">Precisely Engineered.</span></h1>
+          <p class="hero-subtitle">
+            Studio-grade spatial audio with adaptive noise cancellation, built like precision instrumentation. Drag the console below to inspect every angle.
+          </p>
+
+          <div class="hero-highlights">
+            <div class="highlight-item"><span class="spec-tag">−40dB</span><span>Active Noise Cancellation</span></div>
+            <div class="highlight-item"><span class="spec-tag">50h</span><span>Battery Life</span></div>
+            <div class="highlight-item"><span class="spec-tag">0.02s</span><span>Ultra-Low Latency</span></div>
+          </div>
+
+          <div class="hero-buttons">
+            <button class="btn-primary">Pre-Order $299</button>
+            <button class="btn-secondary" id="watchDemoBtn">▶ Watch Demo</button>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat"><h3 data-count="50" data-suffix="K+">0</h3><p>Units Sold</p></div>
+            <div class="divider"></div>
+            <div class="stat"><h3 data-count="4.9" data-suffix="★" data-decimal="1">0</h3><p>Customer Rating</p></div>
+            <div class="divider"></div>
+            <div class="stat"><h3 data-count="120" data-suffix="+">0</h3><p>Countries</p></div>
+          </div>
+        </div>
+
+        <div class="hero-product">
+          <div class="dial-wrap">
+            <svg class="dial-bezel" viewBox="0 0 400 400" aria-hidden="true"></svg>
+            <div class="dial-core">
+              <img id="productImage" class="product-image" src="" alt="AURA Pro headphones in Cyber Black">
+              <canvas id="scene3d-canvas" aria-label="Interactive 3D model of the AURA Pro headphones — drag to rotate"></canvas>
+            </div>
+            <div class="dial-hint">DRAG TO ROTATE</div>
+
+            <div class="color-selector" role="group" aria-label="Choose headphone color">
+              <button class="color-option active" data-color="Cyber Black" data-hex="#17130f" style="background:#17130f" title="Cyber Black" aria-label="Cyber Black"></button>
+              <button class="color-option" data-color="Lunar Silver" data-hex="#d9d2c4" style="background:#d9d2c4" title="Lunar Silver" aria-label="Lunar Silver"></button>
+              <button class="color-option" data-color="Signal Amber" data-hex="#e0a458" style="background:#e0a458" title="Signal Amber" aria-label="Signal Amber"></button>
+              <button class="color-option" data-color="Sage Signal" data-hex="#7fa88c" style="background:#7fa88c" title="Sage Signal" aria-label="Sage Signal"></button>
+            </div>
+
+            <div class="readout-badges">
+              <div class="badge-item top-left"><span class="badge-title">⚡ Fast Charge</span><span class="badge-desc">10m = 5hrs</span></div>
+              <div class="badge-item bottom-right"><span class="badge-title">🎙 8× Mics</span><span class="badge-desc">AI isolation</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section id="features" class="features">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow section-eyebrow">Engineering</span>
+        <h2 class="section-title">Powerhouse Features</h2>
+        <p class="section-subtitle">Everything you need for an immersive, uninterrupted audio session.</p>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-card reveal"><div class="feature-icon">◉</div><h3>Spatial Audio</h3><p>Immersive 3D soundstage with precise object-based audio placement.</p></div>
+        <div class="feature-card reveal"><div class="feature-icon">◈</div><h3>Adaptive ANC</h3><p>Intelligent noise cancellation that recalibrates to your environment in real time.</p></div>
+        <div class="feature-card reveal"><div class="feature-icon">◎</div><h3>AI Voice Isolation</h3><p>Crystal-clear calls powered by 8 beamforming microphones.</p></div>
+        <div class="feature-card reveal"><div class="feature-icon">▣</div><h3>Marathon Battery</h3><p>Up to 50 hours of uninterrupted playback with fast USB-C charging.</p></div>
+        <div class="feature-card reveal"><div class="feature-icon">◫</div><h3>Ultra-Low Latency</h3><p>0.02s response time, tuned specifically for gaming and live streaming.</p></div>
+        <div class="feature-card reveal"><div class="feature-icon">◇</div><h3>Multi-Device Sync</h3><p>Seamlessly hand off audio between phone, tablet, and laptop mid-track.</p></div>
+        <div class="feature-card reveal"><div class="feature-icon">◐</div><h3>Adaptive EQ Profiles</h3><p>Save and switch custom EQ curves per app, mastered for how you actually listen.</p></div>
+        <div class="feature-card reveal"><div class="feature-icon">◆</div><h3>Lossless Wired Mode</h3><p>Plug in over USB-C for bit-perfect, zero-compression studio monitoring.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Build Your Order Section -->
+  <section id="builder" class="builder">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow section-eyebrow">Configure</span>
+        <h2 class="section-title">Build Your Console</h2>
+        <p class="section-subtitle">Pick a finish, a case, and a quantity — the price updates live.</p>
+      </div>
+
+      <div class="builder-panel">
+        <div class="builder-row">
+          <div class="builder-row-label">Finish<span id="builderColorLabel">Cyber Black</span></div>
+          <div class="builder-options" id="builderColors">
+            <button class="chip active" data-color="Cyber Black" data-hex="#17130f">Cyber Black</button>
+            <button class="chip" data-color="Lunar Silver" data-hex="#d9d2c4">Lunar Silver</button>
+            <button class="chip" data-color="Signal Amber" data-hex="#e0a458">Signal Amber</button>
+            <button class="chip" data-color="Sage Signal" data-hex="#7fa88c">Sage Signal</button>
+          </div>
+        </div>
+
+        <div class="builder-row">
+          <div class="builder-row-label">Case<span>Protection for travel</span></div>
+          <div class="builder-options" id="builderCase">
+            <button class="chip active" data-case="Sleeve" data-price="0">Soft Sleeve — Included</button>
+            <button class="chip" data-case="Hardshell" data-price="40">Hardshell Case — +$40</button>
+          </div>
+        </div>
+
+        <div class="builder-row">
+          <div class="builder-row-label">Quantity<span>Per unit: $299</span></div>
+          <div class="qty-control">
+            <button id="qtyMinus" aria-label="Decrease quantity">−</button>
+            <span class="qty-value" id="qtyValue">1</span>
+            <button id="qtyPlus" aria-label="Increase quantity">+</button>
+          </div>
+        </div>
+
+        <div class="builder-total">
+          <span class="builder-total-label">Estimated total</span>
+          <span class="builder-total-value" id="builderTotal">$299</span>
+        </div>
+
+        <button class="btn-primary btn-block" id="addToCartBtn" style="margin-top:1.5rem;">Add to Cart</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Specifications Section -->
+  <section id="specs" class="specifications">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow section-eyebrow">Data Sheet</span>
+        <h2 class="section-title">Technical Specifications</h2>
+        <p class="section-subtitle">Engineered to audiophile standards.</p>
+      </div>
+
+      <div class="specs-grid">
+        <div class="spec-column">
+          <h3 class="spec-category">Audio Performance</h3>
+          <ul class="spec-list">
+            <li><span class="spec-label">Driver Size</span><span class="spec-value">40mm Titanium</span></li>
+            <li><span class="spec-label">Frequency Range</span><span class="spec-value">20Hz – 20kHz</span></li>
+            <li><span class="spec-label">Impedance</span><span class="spec-value">32Ω</span></li>
+            <li><span class="spec-label">Sound Pressure</span><span class="spec-value">110dB SPL</span></li>
+          </ul>
+        </div>
+
+        <div class="spec-column">
+          <h3 class="spec-category">Connectivity</h3>
+          <ul class="spec-list">
+            <li><span class="spec-label">Bluetooth</span><span class="spec-value">5.3 + A2DP</span></li>
+            <li><span class="spec-label">Latency</span><span class="spec-value">0.02s (Gaming)</span></li>
+            <li><span class="spec-label">Codec Support</span><span class="spec-value">LDAC, aptX, AAC</span></li>
+            <li><span class="spec-label">Charging</span><span class="spec-value">USB-C (10m = 5h)</span></li>
+          </ul>
+        </div>
+
+        <div class="spec-column">
+          <h3 class="spec-category">Build & Battery</h3>
+          <ul class="spec-list">
+            <li><span class="spec-label">Weight</span><span class="spec-value">235g</span></li>
+            <li><span class="spec-label">Materials</span><span class="spec-value">Aluminum + Leather</span></li>
+            <li><span class="spec-label">Battery Capacity</span><span class="spec-value">2500mAh</span></li>
+            <li><span class="spec-label">Playtime</span><span class="spec-value">50 Hours</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Comparison Section -->
+  <section id="compare" class="comparison">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow section-eyebrow">Benchmark</span>
+        <h2 class="section-title">How AURA Pro Stacks Up</h2>
+        <p class="section-subtitle">Measured against our own Standard tier and the category average.</p>
+      </div>
+
+      <div class="comparison-table-wrap">
+        <table class="comparison-table">
+          <thead>
+            <tr>
+              <th>Metric</th>
+              <th>Standard</th>
+              <th class="col-highlight">AURA Pro</th>
+              <th>Category Avg.</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Active Noise Cancellation</td><td>30dB</td><td class="col-highlight">40dB</td><td>28dB</td></tr>
+            <tr><td>Battery Life</td><td>40h</td><td class="col-highlight">50h</td><td>32h</td></tr>
+            <tr><td>Latency (Gaming Mode)</td><td>0.06s</td><td class="col-highlight">0.02s</td><td>0.08s</td></tr>
+            <tr><td>AI Voice Isolation</td><td class="no">✗</td><td class="col-highlight yes">✓</td><td class="no">✗</td></tr>
+            <tr><td>Lossless Wired Mode</td><td class="no">✗</td><td class="col-highlight yes">✓</td><td class="no">✗</td></tr>
+            <tr><td>Warranty</td><td>1 Year</td><td class="col-highlight">2 Years</td><td>1 Year</td></tr>
+            <tr><td>Starting Price</td><td>$199</td><td class="col-highlight">$299</td><td>$279</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- Audio Visualizer Section -->
+  <section class="visualizer-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow section-eyebrow">Live Signal</span>
+        <h2 class="section-title">Audio Visualizer</h2>
+        <p class="section-subtitle">Watch the frequencies come alive.</p>
+      </div>
+
+      <div class="visualizer-wrapper">
+        <canvas id="audioCanvas"></canvas>
+        <div class="visualizer-controls">
+          <button id="toggleAudioBtn" class="btn-secondary">▶ Play Demo</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery Section -->
+  <section id="gallery" class="gallery">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow section-eyebrow">Detail Shots</span>
+        <h2 class="section-title">Every Angle, Every Detail</h2>
+        <p class="section-subtitle">Tap a panel for the story behind that detail.</p>
+      </div>
+
+      <div class="gallery-grid" id="galleryGrid">
+        <button class="gallery-card reveal" data-title="Titanium Driver Housing" data-desc="Each 40mm titanium driver is hand-tuned on an acoustic bench before it ships, correcting frequency response to within 1dB of our reference curve.">
+          <div class="gallery-thumb">
+            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=600&q=80" alt="Titanium Driver Housing" class="gallery-img">
+          </div>
+          <h4>Driver Housing</h4><p>Hand-tuned, bench-matched</p>
+        </button>
+        <button class="gallery-card reveal" data-title="Beamforming Mic Array" data-desc="Eight microphones triangulate your voice against ambient noise, feeding an on-device model that isolates speech even on a windy street.">
+          <div class="gallery-thumb">
+            <img src="https://images.unsplash.com/photo-1590658268037-6bf12165a8df?auto=format&fit=crop&w=600&q=80" alt="Beamforming Mic Array" class="gallery-img">
+          </div>
+          <h4>Mic Array</h4><p>8× beamforming capsules</p>
+        </button>
+        <button class="gallery-card reveal" data-title="Memory-Foam Ear Cushions" data-desc="Slow-recovery foam wrapped in protein leather distributes clamping force evenly, keeping sessions comfortable past the four-hour mark.">
+          <div class="gallery-thumb">
+            <img src="https://images.unsplash.com/photo-1546435770-a3e426bf472b?auto=format&fit=crop&w=600&q=80" alt="Memory-Foam Ear Cushions" class="gallery-img">
+          </div>
+          <h4>Ear Cushions</h4><p>Protein leather + memory foam</p>
+        </button>
+        <button class="gallery-card reveal" data-title="Aircraft-Grade Hinge" data-desc="A forged aluminum hinge is rated to 50,000 fold cycles — about thirteen years of twice-daily use — and torque-adjusted for a snug, silent fold.">
+          <div class="gallery-thumb">
+            <img src="https://images.unsplash.com/photo-1484704849700-f032a568e944?auto=format&fit=crop&w=600&q=80" alt="Aircraft-Grade Hinge" class="gallery-img">
+          </div>
+          <h4>Fold Hinge</h4><p>Rated to 50,000 cycles</p>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section id="testimonials" class="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow section-eyebrow">Reviews</span>
+        <h2 class="section-title">Loved by Audiophiles</h2>
+        <p class="section-subtitle">Join thousands of satisfied listeners world-wide.</p>
+      </div>
+
+      <div class="testimonials-grid">
+        <div class="testimonial-card"><div class="stars">★★★★★</div><p class="testimonial-text">"The spatial soundstage is incredible. ANC effortlessly blocks out commute noise without altering dynamic range."</p><div class="testimonial-author"><div class="author-avatar">JD</div><div><h4 class="author-name">John Davis</h4><p class="author-role">Music Producer</p></div></div></div>
+        <div class="testimonial-card"><div class="stars">★★★★★</div><p class="testimonial-text">"Exceptional performance for the price point. Battery life genuinely lasts all week, and latency in competitive games is unnoticeable."</p><div class="testimonial-author"><div class="author-avatar">SK</div><div><h4 class="author-name">Sarah Khan</h4><p class="author-role">Tech Reviewer</p></div></div></div>
+        <div class="testimonial-card"><div class="stars">★★★★★</div><p class="testimonial-text">"The materials feel ultra-premium. Long studio sessions remain comfortable thanks to the lightweight headband distribution."</p><div class="testimonial-author"><div class="author-avatar">MP</div><div><h4 class="author-name">Marcus Prince</h4><p class="author-role">Audio Engineer</p></div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing Section -->
+  <section id="pricing" class="pricing">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow section-eyebrow">Plans</span>
+        <h2 class="section-title">Simple, Transparent Pricing</h2>
+        <p class="section-subtitle">Select the option suited to your workflow.</p>
+      </div>
+
+      <div class="pricing-grid">
+        <div class="pricing-card">
+          <h3>Standard</h3><div class="price">$199</div><p class="price-desc">Perfect for daily listening</p>
+          <ul class="pricing-features"><li>✓ Spatial Audio</li><li>✓ 30dB ANC</li><li>✓ 40hr Battery</li><li>✗ AI Voice Isolation</li><li>✗ Premium Case</li></ul>
+          <button class="btn-secondary">Choose Standard</button>
+        </div>
+
+        <div class="pricing-card featured">
+          <div class="featured-badge">MOST POPULAR</div>
+          <h3>Pro</h3><div class="price">$299</div><p class="price-desc">For true audiophiles</p>
+          <ul class="pricing-features"><li>✓ Spatial Audio</li><li>✓ 40dB ANC</li><li>✓ 50hr Battery</li><li>✓ AI Voice Isolation</li><li>✗ Premium Case</li></ul>
+          <button class="btn-primary">Pre-Order Pro</button>
+        </div>
+
+        <div class="pricing-card">
+          <h3>Pro Max</h3><div class="price">$399</div><p class="price-desc">The ultimate audio workstation</p>
+          <ul class="pricing-features"><li>✓ Spatial Audio</li><li>✓ 40dB ANC</li><li>✓ 50hr Battery</li><li>✓ AI Voice Isolation</li><li>✓ Premium Hardshell Case</li></ul>
+          <button class="btn-secondary">Choose Pro Max</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Countdown Section -->
+  <section class="countdown-section">
+    <div class="container">
+      <div class="countdown-panel">
+        <span class="eyebrow">Launch Window</span>
+        <h2 class="section-title" style="font-size:1.6rem;margin-top:0.6rem;">Pre-Order Pricing Ends In</h2>
+        <div class="countdown-timer" id="countdownTimer" data-deadline="2026-08-20T23:59:59">
+          <div class="countdown-unit"><span class="countdown-value" id="cdDays">00</span><span class="countdown-label">Days</span></div>
+          <div class="countdown-unit"><span class="countdown-value" id="cdHours">00</span><span class="countdown-label">Hours</span></div>
+          <div class="countdown-unit"><span class="countdown-value" id="cdMins">00</span><span class="countdown-label">Mins</span></div>
+          <div class="countdown-unit"><span class="countdown-value" id="cdSecs">00</span><span class="countdown-label">Secs</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section id="faq" class="faq">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow section-eyebrow">Questions</span>
+        <h2 class="section-title">Frequently Asked</h2>
+        <p class="section-subtitle">Can't find what you need? Reach out from the footer below.</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-question">How does adaptive ANC differ from standard noise cancellation?<span class="faq-icon">+</span></button>
+          <div class="faq-answer"><div class="faq-answer-inner">Standard ANC applies a fixed cancellation profile. AURA Pro re-samples ambient noise roughly 200 times per second and recalculates the cancellation curve on the fly, so it stays effective whether you're on a plane or on a train.</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Can I use AURA Pro wired for lossless audio?<span class="faq-icon">+</span></button>
+          <div class="faq-answer"><div class="faq-answer-inner">Yes — connect over USB-C to bypass Bluetooth compression entirely and get bit-perfect playback, ideal for mixing and mastering sessions.</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">What's covered under the 2-year warranty?<span class="faq-icon">+</span></button>
+          <div class="faq-answer"><div class="faq-answer-inner">Manufacturing defects in the drivers, hinge, and battery are covered for 24 months from purchase, including one free battery service if capacity drops below 80%.</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">How long does the Hardshell Case add-on take to ship?<span class="faq-icon">+</span></button>
+          <div class="faq-answer"><div class="faq-answer-inner">Cases ship together with your headphones at no extra lead time — configuring one in the builder above doesn't delay your order.</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Is multi-device sync automatic?<span class="faq-icon">+</span></button>
+          <div class="faq-answer"><div class="faq-answer-inner">Once paired to two or more devices, AURA Pro switches automatically to whichever one starts playing audio — no manual re-pairing needed.</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter Section -->
+  <section class="newsletter">
+    <div class="container">
+      <div class="newsletter-content">
+        <h2>Stay Updated</h2>
+        <p>Subscribe to receive hardware releases, acoustic updates, and VIP offers.</p>
+        <form class="newsletter-form" id="newsletterForm">
+          <input type="email" placeholder="Enter your email" required>
+          <button type="submit" class="btn-primary">Subscribe</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="contact" class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-column">
+          <h4 class="footer-title">AURA Pro</h4>
+          <p class="footer-desc">Premium spatial audio engineering designed for pure acoustic immersion.</p>
+          <div class="social-links">
+            <a href="#" class="social-link">Twitter</a>
+            <a href="#" class="social-link">Instagram</a>
+            <a href="#" class="social-link">GitHub</a>
+          </div>
+        </div>
+
+        <div class="footer-column">
+          <h4 class="footer-title">Product</h4>
+          <ul class="footer-links">
+            <li><a href="#features">Features</a></li>
+            <li><a href="#builder">Build Yours</a></li>
+            <li><a href="#specs">Specifications</a></li>
+            <li><a href="#compare">Compare</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h4 class="footer-title">Company</h4>
+          <ul class="footer-links">
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h4 class="footer-title">Legal</h4>
+          <ul class="footer-links">
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Warranty</a></li>
+            <li><a href="#">Shipping Info</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 AURA Pro. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Cart Drawer -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart">
+    <div class="cart-header">
+      <h3>Your Cart</h3>
+      <button class="cart-close" id="cartCloseBtn" aria-label="Close cart">✕</button>
+    </div>
+    <div class="cart-items" id="cartItems">
+      <p class="cart-empty">Your cart is empty. Configure a pair above.</p>
+    </div>
+    <div class="cart-footer">
+      <div class="cart-total-row"><span>Total</span><span id="cartTotal">$0</span></div>
+      <button class="btn-primary btn-block" id="checkoutBtn">Checkout</button>
+    </div>
+  </aside>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox">
+    <div class="lightbox-panel">
+      <button class="lightbox-close" id="lightboxClose" aria-label="Close">✕</button>
+      <div class="lightbox-icon" id="lightboxIcon">
+        <img src="" id="lightboxImg" alt="Detail Image" style="max-width: 100%; border-radius: 8px; display: none;">
+      </div>
+      <h3 id="lightboxTitle">Detail</h3>
+      <p id="lightboxDesc">Description</p>
+    </div>
+  </div>
+
+  <div class="toast-stack" id="toastStack"></div>
+
+  <script type="importmap">
+    { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.165.0/build/three.module.js" } }
+  </script>
+  <script type="module" src="assets/js/scene3d.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
