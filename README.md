@@ -3,6 +3,7 @@
 A high-performance, interactive 3D landing page and product customizer for **AURA Pro** studio headphones. Built with modern front-end web technologies featuring procedural 3D rendering, dynamic theme controls, real-time price calculations, and a built-in cart experience.
 
 ---
+🔗 **Live Demo:** https://3d-product-showcase-ebon.vercel.app
 
 ## 🌟 Key Features
 
@@ -24,6 +25,8 @@ A high-performance, interactive 3D landing page and product customizer for **AUR
 * **Typography:** Space Grotesk, IBM Plex Sans
 
 ---
+
+
 
 ## 📂 Project Structure
 
